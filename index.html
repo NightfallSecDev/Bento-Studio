@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bento Studio | Modern Creative Agency</title>
+    <meta name="description" content="Bento Studio is a premier software development and creative agency.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Noise & Custom Cursor -->
+    <div class="noise-overlay"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header>
+        <a href="index.html" class="logo">BENTO<span>.</span></a>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Work</a></li>
+                <li><a href="about.html">Studio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <div class="hero-badge">
+                <span class="badge-highlight">New</span>
+                <span>Bento Grid Framework 2.0 Released</span>
+            </div>
+            <h1>Digital Excellence,<br><span class="gradient-text">Modularly Crafted.</span></h1>
+            <p>We build scalable software, dynamic brands, and premium web experiences for forward-thinking companies.</p>
+            <div class="hero-actions">
+                <a href="contact.html" class="btn-primary">Start a Project</a>
+                <a href="#work" class="btn-secondary">View Our Work</a>
+            </div>
+        </div>
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All Work</button>
+            <button class="filter-btn" data-filter="software">Software</button>
+            <button class="filter-btn" data-filter="marketing">Marketing</button>
+            <button class="filter-btn" data-filter="visuals">Visuals</button>
+        </div>
+
+        <div class="bento-grid">
+            <!-- Card 1 -->
+            <div class="bento-card large" data-category="software">
+                <span class="bento-tag">SaaS Platform</span>
+                <img src="/home/kali/.gemini/antigravity/brain/a64fe397-8da0-480f-a44a-c35cb52b9501/bento_studio_case_1_1779533191476.png" alt="Project Catalyst Dashboard" class="bento-bg">
+                <div class="bento-content">
+                    <h3>Project Catalyst</h3>
+                    <p>A comprehensive developer analytics dashboard designed to monitor active sprints and code deployments.</p>
+                    <div class="full-desc" style="display:none;">Project Catalyst redefines developer productivity by providing real-time telemetry on code commits, pull requests, and deployment status. Designed with a dark slate UI and electric lavender accents, it offers a distraction-free environment for engineering teams.</div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bento-card tall" data-category="marketing">
+                <span class="bento-tag">Analytics</span>
+                <img src="/home/kali/.gemini/antigravity/brain/a64fe397-8da0-480f-a44a-c35cb52b9501/bento_studio_case_2_1779533206149.png" alt="Marketing Performance Dashboard" class="bento-bg">
+                <div class="bento-content">
+                    <h3>FinServe Growth</h3>
+                    <p>Marketing performance tracking for high-velocity campaigns.</p>
+                    <div class="full-desc" style="display:none;">This dashboard centralizes ad spend, conversion rates, and ROI into a seamless 3D visual experience. Crafted for marketing executives who need quick insights without sacrificing aesthetic quality.</div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bento-card wide" data-category="visuals">
+                <span class="bento-tag">Brand Identity</span>
+                <img src="/home/kali/.gemini/antigravity/brain/a64fe397-8da0-480f-a44a-c35cb52b9501/bento_studio_case_3_1779533222818.png" alt="Aether Creative Portfolio" class="bento-bg">
+                <div class="bento-content">
+                    <h3>Aether Rebrand</h3>
+                    <p>Pushing visual boundaries with interactive 3D and neon typography.</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bento-card" data-category="software">
+                <span class="bento-tag">Mobile App</span>
+                <div style="background: linear-gradient(45deg, #1A1C1E, #9D4EDD); width: 100%; height: 100%; position: absolute; top:0; left:0; z-index:0;" class="bento-bg"></div>
+                <div class="bento-content">
+                    <h3>Nexus Wallet</h3>
+                    <p>Crypto asset management reimagined.</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="bento-card" data-category="visuals">
+                <span class="bento-tag">Web Design</span>
+                <div style="background: #25282C; width: 100%; height: 100%; position: absolute; top:0; left:0; z-index:0;" class="bento-bg"></div>
+                <div class="bento-content">
+                    <h3>Lumina Studio</h3>
+                    <p>Photography portfolio with smooth scroll.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 1: Clients -->
+        <section class="clients-section">
+            <div class="clients-track">
+                <h4>Acme Corp</h4>
+                <h4>Globex</h4>
+                <h4>Soylent</h4>
+                <h4>Initech</h4>
+                <h4>Umbrella</h4>
+                <h4>Massive Dynamic</h4>
+            </div>
+        </section>
+
+        <!-- Section 2: Services Overview -->
+        <section class="section-spacer">
+            <h2 class="section-title">Capabilities.</h2>
+            <div class="grid-3">
+                <div class="bento-card" style="cursor: default;">
+                    <div class="icon-wrap">✧</div>
+                    <div class="bento-content">
+                        <h3>Strategy & Brand</h3>
+                        <p style="display:block; opacity:1; transform:none; margin-top:1rem;">We define your digital presence from the ground up, ensuring a cohesive and premium brand identity.</p>
+                    </div>
+                </div>
+                <div class="bento-card" style="cursor: default;">
+                    <div class="icon-wrap">⚡</div>
+                    <div class="bento-content">
+                        <h3>Product Design</h3>
+                        <p style="display:block; opacity:1; transform:none; margin-top:1rem;">Creating intuitive, high-conversion user interfaces utilizing modern glassmorphic and bento aesthetics.</p>
+                    </div>
+                </div>
+                <div class="bento-card" style="cursor: default;">
+                    <div class="icon-wrap">⚙</div>
+                    <div class="bento-content">
+                        <h3>Engineering</h3>
+                        <p style="display:block; opacity:1; transform:none; margin-top:1rem;">Scalable architecture utilizing Next.js, WebGL, and robust microservices for maximum performance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Metrics -->
+        <section class="section-spacer">
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-number">150+</div>
+                    <div class="metric-label">Projects Shipped</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">99%</div>
+                    <div class="metric-label">Client Retention</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">$50M</div>
+                    <div class="metric-label">Revenue Generated</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">14</div>
+                    <div class="metric-label">Global Awards</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Testimonials -->
+        <section class="section-spacer">
+            <h2 class="section-title">Client Feedback.</h2>
+            <div class="grid-3">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">"Bento Studio completely transformed our digital product. The attention to UI detail and the micro-animations are simply world-class."</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h5>Sarah Jenkins</h5>
+                            <span>CTO, FinServe</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">"Working with them was a breeze. They delivered a high-end marketing site that increased our conversion rate by over 40%."</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #1A1C1E, #F8F9FA);"></div>
+                        <div class="author-info">
+                            <h5>Marcus Cole</h5>
+                            <span>VP Marketing, Aether</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">"The engineering is rock solid. They don't just make it look pretty; the underlying code architecture is scalable and blazing fast."</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #25282C, #8E96A4);"></div>
+                        <div class="author-info">
+                            <h5>Elena Rossi</h5>
+                            <span>Founder, Nexus</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Call to Action -->
+        <section class="cta-section">
+            <h2>Ready to build?</h2>
+            <p>Let's collaborate to create a digital experience that will elevate your brand and drive results.</p>
+            <a href="contact.html" class="btn-submit" style="display: inline-block; width: auto; text-decoration: none;">Start a Project</a>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">BENTO<span>.</span></a>
+                <p>Shaping digital futures.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-col">
+                    <h4>Studio</h4>
+                    <a href="index.html">Work</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                </div>
+                <div class="link-col">
+                    <h4>Social</h4>
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Dribbble</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bento Studio. All rights reserved.</p>
+            <p>Designed with <span style="color: var(--electric-lavender)">♥</span> for the web.</p>
+        </div>
+    </footer>
+
+    <!-- Case Study Drawer -->
+    <div class="case-study-drawer" id="case-study-drawer">
+        <button class="close-drawer">&times;</button>
+        <div class="drawer-header">
+            <img src="" alt="Case Study Cover">
+            <div class="drawer-title">
+                <h2>Project Title</h2>
+                <div class="drawer-meta">
+                    <div class="drawer-meta-item">
+                        <span>Category</span>
+                        <span>Software</span>
+                    </div>
+                    <div class="drawer-meta-item">
+                        <span>Year</span>
+                        <span>2026</span>
+                    </div>
+                    <div class="drawer-meta-item">
+                        <span>Timeline</span>
+                        <span>3 Months</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="drawer-body">
+            <p>Project details will appear here.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
